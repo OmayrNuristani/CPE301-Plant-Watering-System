@@ -1,6 +1,6 @@
 # Smart Plant Watering System
 
-Group 15
+**Group 15**
 Omayr Nuristani
 CPE 301 Final Project
 
