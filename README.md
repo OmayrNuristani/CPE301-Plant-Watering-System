@@ -15,4 +15,5 @@ a DS1307 RTC for timestamped serial logging, and a 16x2 LCD.
 
 ## Files
 - plantwatering_cpe301final.ino: main code
+- Report PDF: full project report
 
